@@ -18,12 +18,12 @@ Jogo de terminal feito em Python, com dois modos: tu adivinhas o número do comp
 
     python main.py
 
-3. Escolhe o modo:
+4. Escolhe o modo:
     - **1**: tu adivinhas o número que o computador escolheu
     - **2**: pensas num número entre 1 e 100 e o computador tenta adivinhar. Responde `c` (certo), `a` (mais alto) ou `b` (mais baixo)
 
 ## Como funciona o modo inverso
-O computador usa pesquisa binária: em cada tentativa escolhe o meio de intervalo que resta, e cada resposta corta o intervalo ao meio. Por isso, nunca precisa de mais de 7 tentativas para um número entre 1 e 100.
+O computador usa pesquisa binária: em cada tentativa escolhe o meio do intervalo que resta, e cada resposta corta o intervalo ao meio. Por isso, nunca precisa de mais de 7 tentativas para um número entre 1 e 100.
 
 ## O que aprendi
 Ciclos, condições, funções, o módulo random, ficheiros JSON, tratamento de erros com try/except e pesquisa binária.
